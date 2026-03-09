@@ -1,0 +1,72 @@
+  .chepter1 {
+    margin-top: 100px;
+
+  }
+  .vrese1{
+    margin-top: 150px;
+
+  }
+
+  .bordertop1 {
+    border-top: 1px solid rgb(198, 198, 198);
+    width: 80%;
+    margin-left: 160px;
+
+  }
+  .logo1 {
+    width: 100px;
+  }
+
+  .logo1:hover {
+    background-color: rgb(255, 243, 237);
+    border-radius: 5px;
+    width: 100px;
+  }
+
+  .logo {
+    width: 70px;
+  }
+
+  .logo:hover {
+    background-color: rgb(255, 243, 237);
+    border-radius: 5px;
+    width: 70px;
+  }
+
+  nav {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  .texts3 {
+    font-size: 19px;
+    margin-top: 30px;
+    margin-left: 170px;
+  }
+
+  .fororenge {
+    color: rgb(228, 148, 0);
+    font-size: 17px;
+  }
+
+  .texts4 {
+    font-size: 16px;
+  }
+
+  .formargin {
+    margin-left: 170px;
+  }
+
+  .forhover {
+    height: 90px;
+    width: 1050px;
+    padding-top: 15px;
+    align-items: center;
+  }
+
+  .forhover:hover {
+    background-color: rgb(255, 243, 237);
+    border-radius: 10px;
+    width: 1050px;
+    height: 90px;
+
+  }

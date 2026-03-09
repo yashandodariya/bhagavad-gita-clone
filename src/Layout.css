@@ -1,0 +1,38 @@
+  body {
+    background-color: rgb(248, 249, 250);
+    overflow-x: hidden;
+  }
+
+  
+  .footer {
+    margin-top: 50px;
+
+  }
+
+  .footer a {
+    color: grey;
+    margin-top: 70px;
+  }
+
+  .footerlogo {
+    margin-left: 700px;
+    margin-top: 20px;
+
+  }
+
+  .footerlogo i {
+    padding: 10px;
+    color: gray;
+  }
+
+  .bordertop {
+    border-top: 1px solid rgb(198, 198, 198);
+    width: 100%;
+
+  }
+
+  .borderfirst {
+    border-bottom: 1px solid rgb(198, 198, 198);
+    width: 100%;
+
+  }
